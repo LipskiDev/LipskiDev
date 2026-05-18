@@ -41,6 +41,6 @@ C++ • Vulkan • GLSL • Unreal Engine • Blender • Linux • Git
 
 ## Links
 
-* Portfolio: [maxlipski.dev](maxlipski.dev)
-* GitHub: [github.com/LipskiDev](github.com/LipskiDev)
-* LinkedIn: [linkedin.com/in/maximilian-lipski](linkedin.com/in/maximilian-lipski)
+* Portfolio: [maxlipski.dev](https://maxlipski.dev)
+* GitHub: [github.com/LipskiDev](https://github.com/LipskiDev)
+* LinkedIn: [linkedin.com/in/maximilian-lipski](https://linkedin.com/in/maximilian-lipski)
